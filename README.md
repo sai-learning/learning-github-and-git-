@@ -12,3 +12,9 @@ I am learning Python from zero.
 - Python
 - Git
 - GitHUB
+  git init -	Starts Git tracking in a folder
+git add	-Selects changes to save
+git commit-Saves a snapshot locally
+git push-Uploads your commits to GitHub
+git pull-Downloads changes from GitHub and integrates them into your local project
+  Git pull brings the changes from github into your local project 
